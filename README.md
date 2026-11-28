@@ -1,4 +1,5 @@
 # heart-love ❤️
+<img width="1252" height="1014" alt="Screenshot 2026-11-28 152446" src="https://github.com/user-attachments/assets/a320d257-18ad-4a63-9ca5-e09d3aeb1cc5" />
 
 A little Python project where words meaning "love" in different languages come together to form a heart.
 
